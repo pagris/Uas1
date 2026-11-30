@@ -1,0 +1,110 @@
+[
+    {
+        "merged": "com.seiunstore.app-debug-32:/layout_activity_login.xml.flat",
+        "source": "com.seiunstore.app-main-34:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.seiunstore.app-debug-32:/layout_activity_register.xml.flat",
+        "source": "com.seiunstore.app-main-34:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.seiunstore.app-debug-32:/drawable_ic_launcher.xml.flat",
+        "source": "com.seiunstore.app-main-34:/drawable/ic_launcher.xml"
+    },
+    {
+        "merged": "com.seiunstore.app-debug-32:/layout_activity_game_form.xml.flat",
+        "source": "com.seiunstore.app-main-34:/layout/activity_game_form.xml"
+    },
+    {
+        "merged": "com.seiunstore.app-debug-32:/drawable_bg_btn_primary.xml.flat",
+        "source": "com.seiunstore.app-main-34:/drawable/bg_btn_primary.xml"
+    },
+    {
+        "merged": "com.seiunstore.app-debug-32:/layout_item_game.xml.flat",
+        "source": "com.seiunstore.app-main-34:/layout/item_game.xml"
+    },
+    {
+        "merged": "com.seiunstore.app-debug-32:/layout_activity_game_detail.xml.flat",
+        "source": "com.seiunstore.app-main-34:/layout/activity_game_detail.xml"
+    },
+    {
+        "merged": "com.seiunstore.app-debug-32:/layout_fragment_game_list.xml.flat",
+        "source": "com.seiunstore.app-main-34:/layout/fragment_game_list.xml"
+    },
+    {
+        "merged": "com.seiunstore.app-debug-32:/menu_bottom_nav.xml.flat",
+        "source": "com.seiunstore.app-main-34:/menu/bottom_nav.xml"
+    },
+    {
+        "merged": "com.seiunstore.app-debug-32:/drawable_ic_category.xml.flat",
+        "source": "com.seiunstore.app-main-34:/drawable/ic_category.xml"
+    },
+    {
+        "merged": "com.seiunstore.app-debug-32:/layout_item_kategori.xml.flat",
+        "source": "com.seiunstore.app-main-34:/layout/item_kategori.xml"
+    },
+    {
+        "merged": "com.seiunstore.app-debug-32:/layout_item_chip_label.xml.flat",
+        "source": "com.seiunstore.app-main-34:/layout/item_chip_label.xml"
+    },
+    {
+        "merged": "com.seiunstore.app-debug-32:/drawable_bg_input.xml.flat",
+        "source": "com.seiunstore.app-main-34:/drawable/bg_input.xml"
+    },
+    {
+        "merged": "com.seiunstore.app-debug-32:/drawable_bg_chip_outline.xml.flat",
+        "source": "com.seiunstore.app-main-34:/drawable/bg_chip_outline.xml"
+    },
+    {
+        "merged": "com.seiunstore.app-debug-32:/drawable_ic_game.xml.flat",
+        "source": "com.seiunstore.app-main-34:/drawable/ic_game.xml"
+    },
+    {
+        "merged": "com.seiunstore.app-debug-32:/layout_fragment_kategori.xml.flat",
+        "source": "com.seiunstore.app-main-34:/layout/fragment_kategori.xml"
+    },
+    {
+        "merged": "com.seiunstore.app-debug-32:/drawable_ic_dashboard.xml.flat",
+        "source": "com.seiunstore.app-main-34:/drawable/ic_dashboard.xml"
+    },
+    {
+        "merged": "com.seiunstore.app-debug-32:/drawable_bg_btn_danger.xml.flat",
+        "source": "com.seiunstore.app-main-34:/drawable/bg_btn_danger.xml"
+    },
+    {
+        "merged": "com.seiunstore.app-debug-32:/layout_fragment_dashboard.xml.flat",
+        "source": "com.seiunstore.app-main-34:/layout/fragment_dashboard.xml"
+    },
+    {
+        "merged": "com.seiunstore.app-debug-32:/layout_item_game_mini.xml.flat",
+        "source": "com.seiunstore.app-main-34:/layout/item_game_mini.xml"
+    },
+    {
+        "merged": "com.seiunstore.app-debug-32:/drawable_nav_item_color.xml.flat",
+        "source": "com.seiunstore.app-main-34:/drawable/nav_item_color.xml"
+    },
+    {
+        "merged": "com.seiunstore.app-debug-32:/layout_item_chip_check.xml.flat",
+        "source": "com.seiunstore.app-main-34:/layout/item_chip_check.xml"
+    },
+    {
+        "merged": "com.seiunstore.app-debug-32:/drawable_bg_card.xml.flat",
+        "source": "com.seiunstore.app-main-34:/drawable/bg_card.xml"
+    },
+    {
+        "merged": "com.seiunstore.app-debug-32:/drawable_bg_logo.xml.flat",
+        "source": "com.seiunstore.app-main-34:/drawable/bg_logo.xml"
+    },
+    {
+        "merged": "com.seiunstore.app-debug-32:/drawable_bg_btn_outline.xml.flat",
+        "source": "com.seiunstore.app-main-34:/drawable/bg_btn_outline.xml"
+    },
+    {
+        "merged": "com.seiunstore.app-debug-32:/layout_activity_main.xml.flat",
+        "source": "com.seiunstore.app-main-34:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.seiunstore.app-debug-32:/drawable_bg_chip.xml.flat",
+        "source": "com.seiunstore.app-main-34:/drawable/bg_chip.xml"
+    }
+]
