@@ -1,0 +1,618 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-serif: 'Playfair Display', Georgia, Cambria, 'Times New Roman', Times, serif;
+}
+
+@layer base {
+    html {
+        background-color: #101820;
+        color: #e9e5dc;
+        font-family: var(--font-sans);
+    }
+
+    body {
+        background-color: #101820;
+        color: #e9e5dc;
+        min-height: 100vh;
+    }
+}
+
+:root {
+    color-scheme: dark;
+    --persona-ink: #070708;
+    --persona-panel: #131315;
+    --persona-panel-raised: #1d1d21;
+    --persona-red: #f20d24;
+    --persona-red-bright: #ff3047;
+    --persona-paper: #fffdf8;
+    --persona-muted: #b5b2b2;
+}
+
+html,
+body {
+    background-color: var(--persona-ink);
+    color: var(--persona-paper);
+}
+
+body {
+    background-image:
+        radial-gradient(circle, rgb(255 255 255 / 8%) 1px, transparent 1.6px),
+        linear-gradient(115deg, transparent 0 71%, rgb(242 13 36 / 9%) 71% 73%, transparent 73%),
+        linear-gradient(115deg, transparent 0 84%, rgb(242 13 36 / 13%) 84% 86%, transparent 86%);
+    background-size: 22px 22px, 100% 100%, 100% 100%;
+}
+
+body > header,
+body > header > div:first-child {
+    background-color: rgb(9 9 11 / 96%);
+}
+
+body > header {
+    border-bottom: 0;
+    position: relative;
+}
+
+body > header::after {
+    background: var(--persona-red);
+    clip-path: polygon(0 0, 100% 0, 98.8% 100%, 0 100%);
+    content: '';
+    display: block;
+    height: 7px;
+}
+
+body > aside {
+    border-right: 3px solid var(--persona-red);
+}
+
+body > footer {
+    border-top: 2px solid var(--persona-red);
+}
+
+h1,
+h2,
+h3 {
+    color: var(--persona-paper);
+    font-family: 'Arial Black', 'Franklin Gothic Heavy', Impact, var(--font-sans);
+    font-style: italic;
+    letter-spacing: -0.045em;
+    text-transform: uppercase;
+}
+
+::selection {
+    background: var(--persona-red);
+    color: var(--persona-paper);
+}
+
+[class*="bg-[#101820]"] {
+    background-color: var(--persona-ink) !important;
+}
+
+[class*="bg-[#182630]"] {
+    background-color: var(--persona-panel) !important;
+    box-shadow: 5px 5px 0 rgb(237 28 36 / 14%);
+}
+
+[class*="bg-[#263944]"] {
+    background-color: var(--persona-panel-raised) !important;
+}
+
+[class*="bg-[#2f4552]"],
+[class*="bg-[#4a6370]"] {
+    background-color: var(--persona-red) !important;
+}
+
+[class*="bg-[#c58b57]"],
+[class*="bg-[#e9e5dc]"] {
+    background-color: var(--persona-red) !important;
+}
+
+[class*="text-[#101820]"] {
+    color: var(--persona-ink) !important;
+}
+
+[class*="text-[#e9e5dc]"] {
+    color: var(--persona-paper) !important;
+}
+
+[class*="text-[#a7b0b3]"] {
+    color: var(--persona-muted) !important;
+}
+
+[class*="text-[#c58b57]"] {
+    color: var(--persona-red) !important;
+}
+
+[class*="border-[#2f4552]"] {
+    border-color: #681319 !important;
+}
+
+[class*="border-[#c58b57]"],
+[class*="ring-[#c58b57]"] {
+    --tw-ring-color: var(--persona-red) !important;
+    border-color: var(--persona-red) !important;
+}
+
+[class*="hover:border-[#c58b57]"]:hover {
+    border-color: var(--persona-red-bright) !important;
+}
+
+[class*="hover:bg-[#d19a68]"]:hover {
+    background-color: var(--persona-red-bright) !important;
+}
+
+[class*="hover:text-[#c58b57]"]:hover {
+    color: var(--persona-red-bright) !important;
+}
+
+[class*="rounded-[4px]"] {
+    border-radius: 2px !important;
+}
+
+button,
+a[class*="h-[44px]"] {
+    font-weight: 800;
+    letter-spacing: 0.035em;
+    text-transform: uppercase;
+}
+
+button:not([data-slider-prev]):not([data-slider-next]),
+a[class*="bg-[#c58b57]"] {
+    clip-path: polygon(8px 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%, 0 8px);
+}
+
+input,
+select,
+textarea {
+    border-radius: 2px !important;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: var(--persona-red) !important;
+    outline: 2px solid rgb(237 28 36 / 28%);
+    outline-offset: 2px;
+}
+
+th {
+    color: var(--persona-red);
+    font-size: 0.78rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+aside a[class*="bg-[#263944]"] {
+    background-color: var(--persona-red) !important;
+    color: var(--persona-ink) !important;
+}
+
+a.group > div:first-child {
+    clip-path: polygon(0 0, 96% 0, 100% 8%, 100% 100%, 4% 100%, 0 92%);
+}
+
+a.group:hover img,
+[data-hero-slider] img {
+    filter: contrast(1.08) saturate(1.12);
+}
+
+.persona-hero {
+    isolation: isolate;
+    position: relative;
+    background-image:
+        linear-gradient(115deg, transparent 0 52%, rgb(242 13 36 / 7%) 52% 72%, transparent 72%),
+        radial-gradient(circle, rgb(255 255 255 / 8%) 1px, transparent 1.6px);
+    background-size: 100% 100%, 18px 18px;
+}
+
+.persona-hero::before {
+    background: linear-gradient(155deg, var(--persona-red) 0 62%, #a90018 62% 100%);
+    clip-path: polygon(22% 0, 100% 0, 76% 100%, 0 100%);
+    content: '';
+    height: 125%;
+    opacity: 0.2;
+    position: absolute;
+    right: 4%;
+    top: -12%;
+    transform: rotate(3deg);
+    width: 44%;
+    z-index: -1;
+}
+
+.persona-hero::after {
+    background: var(--persona-red);
+    clip-path: polygon(8% 0, 100% 0, 92% 100%, 0 100%);
+    color: var(--persona-paper);
+    content: 'SEIUNSTORE / SELECT';
+    font-size: 0.72rem;
+    font-style: italic;
+    font-weight: 900;
+    letter-spacing: 0.12em;
+    padding: 9px 16px;
+    position: absolute;
+    right: 8%;
+    text-transform: uppercase;
+    top: 3rem;
+    transform: rotate(5deg);
+    z-index: 2;
+}
+
+.persona-nav {
+    gap: 12px !important;
+}
+
+.persona-nav-link {
+    align-items: center;
+    display: inline-flex;
+    font-weight: 900 !important;
+    height: 42px;
+    isolation: isolate;
+    letter-spacing: 0.05em;
+    padding: 0 14px;
+    position: relative;
+    text-transform: uppercase;
+}
+
+.persona-nav-link::before {
+    background: var(--persona-red);
+    clip-path: polygon(8% 0, 100% 0, 92% 100%, 0 100%);
+    content: '';
+    inset: 0;
+    position: absolute;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 180ms ease;
+    z-index: -1;
+}
+
+.persona-nav-link:hover::before,
+.persona-nav-link.persona-nav-active::before {
+    transform: scaleX(1);
+}
+
+.persona-nav-link:hover,
+.persona-nav-link.persona-nav-active {
+    color: var(--persona-ink) !important;
+}
+
+.persona-kicker {
+    background: var(--persona-paper);
+    border-left: 6px solid var(--persona-red);
+    clip-path: polygon(5% 0, 100% 0, 95% 100%, 0 100%);
+    color: var(--persona-ink) !important;
+    display: inline-flex;
+    padding: 7px 13px;
+    transform: skew(-7deg);
+    width: fit-content;
+}
+
+.persona-title {
+    background: var(--persona-red) !important;
+    clip-path: polygon(4% 0, 100% 0, 96% 100%, 0 88%);
+    color: var(--persona-paper) !important;
+    display: table;
+    font-family: 'Arial Black', 'Franklin Gothic Heavy', Impact, var(--font-sans) !important;
+    font-size: clamp(2.4rem, 5vw, 4.2rem) !important;
+    letter-spacing: -0.075em !important;
+    line-height: 0.96 !important;
+    margin-left: -0.12em;
+    max-width: 100%;
+    padding: 0.1em 0.24em 0.18em;
+    text-shadow: 3px 3px 0 var(--persona-ink), 7px 7px 0 rgb(242 13 36 / 45%);
+    transform: skew(-7deg) rotate(-2deg);
+    width: fit-content;
+}
+
+.persona-cover-frame {
+    border: 7px solid var(--persona-paper);
+    box-shadow: 12px 12px 0 var(--persona-red), 0 26px 48px rgb(0 0 0 / 48%);
+    clip-path: polygon(3% 0, 100% 0, 97% 100%, 0 96%);
+    transform: rotate(-1.5deg) skew(-1deg);
+}
+
+.persona-cover-frame img {
+    transform: scale(1.035);
+}
+
+.persona-glitch {
+    isolation: isolate;
+    position: relative;
+}
+
+.persona-glitch::before,
+.persona-glitch::after {
+    content: attr(data-glitch);
+    inset: 0;
+    opacity: 0;
+    pointer-events: none;
+    position: absolute;
+    white-space: inherit;
+}
+
+.persona-glitch::before {
+    color: var(--persona-paper);
+    text-shadow: -3px 0 var(--persona-red);
+}
+
+.persona-glitch::after {
+    color: var(--persona-red-bright);
+    text-shadow: 2px 0 var(--persona-paper);
+}
+
+@keyframes persona-glitch-before {
+    0%,
+    86%,
+    100% {
+        clip-path: inset(0 0 0 0);
+        opacity: 0;
+        transform: translate(0);
+    }
+
+    88% {
+        clip-path: inset(12% 0 68% 0);
+        opacity: 0.9;
+        transform: translate(-4px, -1px) skewX(-5deg);
+    }
+
+    90% {
+        clip-path: inset(58% 0 18% 0);
+        opacity: 0.8;
+        transform: translate(3px, 1px) skewX(4deg);
+    }
+
+    92% {
+        clip-path: inset(30% 0 48% 0);
+        opacity: 0.65;
+        transform: translate(-2px, 0);
+    }
+
+    94% {
+        opacity: 0;
+    }
+}
+
+@keyframes persona-glitch-after {
+    0%,
+    89%,
+    100% {
+        clip-path: inset(0 0 0 0);
+        opacity: 0;
+        transform: translate(0);
+    }
+
+    91% {
+        clip-path: inset(65% 0 8% 0);
+        opacity: 0.8;
+        transform: translate(4px, 1px) skewX(6deg);
+    }
+
+    93% {
+        clip-path: inset(18% 0 58% 0);
+        opacity: 0.9;
+        transform: translate(-3px, -1px) skewX(-4deg);
+    }
+
+    95% {
+        opacity: 0;
+    }
+}
+
+@keyframes persona-glitch-hover {
+    0%,
+    100% {
+        opacity: 0;
+        transform: translate(0);
+    }
+
+    25% {
+        clip-path: inset(12% 0 68% 0);
+        opacity: 0.9;
+        transform: translate(-4px, -1px) skewX(-5deg);
+    }
+
+    50% {
+        clip-path: inset(58% 0 18% 0);
+        opacity: 0.75;
+        transform: translate(3px, 1px) skewX(4deg);
+    }
+
+    75% {
+        clip-path: inset(32% 0 46% 0);
+        opacity: 0.85;
+        transform: translate(-2px, 0);
+    }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .persona-glitch::before {
+        animation: persona-glitch-before 4.8s steps(2, end) infinite;
+    }
+
+    .persona-glitch::after {
+        animation: persona-glitch-after 4.8s steps(2, end) infinite;
+    }
+
+    .persona-glitch:hover::before,
+    .persona-glitch:hover::after {
+        animation: persona-glitch-hover 0.34s steps(2, end) 2;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .persona-glitch::before,
+    .persona-glitch::after {
+        animation: none !important;
+    }
+}
+
+@media (max-width: 767px) {
+    .persona-hero::after {
+        display: none;
+    }
+
+    .persona-cover-frame {
+        border-width: 4px;
+        box-shadow: 7px 7px 0 var(--persona-red);
+    }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    button,
+    a {
+        transition-duration: 180ms;
+    }
+
+    a[class*="h-[44px]"]:hover {
+        transform: translate(-2px, -2px) skew(-1deg);
+    }
+}
+
+.site-sidebar {
+    background: linear-gradient(180deg, #111216, #08090b 72%);
+    border-right: 3px solid var(--persona-red);
+    box-shadow: 16px 0 40px rgb(0 0 0 / 24%);
+    overflow: hidden auto;
+}
+
+.site-sidebar::before {
+    background: linear-gradient(180deg, var(--persona-red), transparent);
+    clip-path: polygon(100% 0, 100% 100%, 0 78%);
+    content: '';
+    height: 180px;
+    opacity: 0.8;
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 12px;
+}
+
+.site-sidebar-edition,
+.site-sidebar-footer {
+    color: var(--persona-muted);
+    font-size: 0.62rem;
+    font-weight: 700;
+    letter-spacing: 0.13em;
+    line-height: 1.5;
+}
+
+.site-sidebar-link {
+    align-items: center;
+    border-left: 3px solid transparent;
+    color: var(--persona-paper);
+    display: flex;
+    font-size: 0.88rem;
+    font-weight: 800;
+    gap: 12px;
+    min-height: 48px;
+    padding: 0 12px;
+    position: relative;
+    text-transform: uppercase;
+    transition: background-color 180ms ease, color 180ms ease, transform 180ms ease;
+}
+
+.site-sidebar-index {
+    color: var(--persona-red);
+    font-size: 0.7rem;
+    font-weight: 900;
+}
+
+.site-sidebar-link:hover {
+    background: rgb(242 13 36 / 12%);
+    border-left-color: var(--persona-red);
+    color: var(--persona-paper);
+    transform: translateX(4px);
+}
+
+.site-sidebar-link.site-sidebar-active {
+    background: var(--persona-red);
+    border-left-color: var(--persona-paper);
+    clip-path: polygon(0 0, 100% 0, 96% 100%, 0 100%);
+    color: var(--persona-ink) !important;
+}
+
+.site-sidebar-link.site-sidebar-active .site-sidebar-index {
+    color: var(--persona-ink);
+}
+
+.site-sidebar-action {
+    align-items: center;
+    clip-path: polygon(8px 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%, 0 8px);
+    display: flex;
+    font-size: 0.82rem;
+    font-weight: 800;
+    height: 44px;
+    justify-content: center;
+    letter-spacing: 0.04em;
+    padding: 0 12px;
+    text-transform: uppercase;
+    transition: background-color 180ms ease, color 180ms ease, transform 180ms ease;
+}
+
+.site-sidebar-action:hover {
+    transform: translate(-2px, -2px);
+}
+
+.site-sidebar-logout {
+    background: transparent;
+    border: 1px solid var(--persona-red);
+    color: var(--persona-paper) !important;
+}
+
+.site-sidebar-user {
+    border-top: 1px solid rgb(255 255 255 / 12%);
+    color: var(--persona-paper);
+    font-size: 0.8rem;
+    font-weight: 700;
+    padding-top: 12px;
+}
+
+.site-mobile-header {
+    background: rgb(8 9 11 / 96%);
+    border-bottom: 2px solid var(--persona-red);
+}
+
+.site-mobile-drawer {
+    background-image: radial-gradient(circle at 100% 0, rgb(242 13 36 / 16%), transparent 38%);
+}
+
+@keyframes persona-control-glitch {
+    0%,
+    100% {
+        filter: none;
+        transform: translateX(0);
+    }
+
+    22% {
+        filter: drop-shadow(-2px 0 var(--persona-paper)) drop-shadow(2px 0 var(--persona-red));
+        transform: translateX(-2px) skewX(-2deg);
+    }
+
+    46% {
+        filter: drop-shadow(2px 0 var(--persona-paper)) drop-shadow(-2px 0 var(--persona-red));
+        transform: translateX(2px) skewX(2deg);
+    }
+
+    70% {
+        filter: drop-shadow(-1px 0 var(--persona-red-bright));
+        transform: translateX(-1px);
+    }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .persona-control-glitch {
+        animation: persona-control-glitch 240ms steps(2, end);
+    }
+}
+
+@media (max-width: 767px) {
+    .site-sidebar-link {
+        min-height: 56px;
+    }
+}
